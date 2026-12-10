@@ -1,0 +1,16 @@
+# Private originals: the CV has a phone number, the raw photo has GPS EXIF.
+*_CV.pdf
+dana-profile-img.jpeg
+# Throwaway prototype
+prototype-index.html
+# Source paper PDFs (figures are cropped into img/papers/)
+3706599.3719824.pdf
+LLM-based chatbots*.pdf
+# Internal notes: local only, not published
+DECISIONS.md
+cv-todo.md
+CLAUDE.md
+GLOSSARY.md
+check.py
+docs/
+.scratch/
