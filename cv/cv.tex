@@ -1,0 +1,111 @@
+% Dana You, English CV. Layout follows Minyoung Park's CV (same lab). Build: xelatex cv.tex
+\documentclass[10pt]{article}
+\usepackage[a4paper,top=0.835in,bottom=1in,left=1in,right=0.835in]{geometry}
+\usepackage{fontspec}
+\setmainfont{EBGaramond}[Path=fonts/, Extension=.otf, UprightFont=*-Regular,
+  ItalicFont=*-Italic, BoldFont=*-Bold, BoldItalicFont=*-BoldItalic]
+\usepackage{enumitem,titlesec,xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{link}{HTML}{1155CC}
+\newcommand{\link}[2]{\href{#1}{\color{link}#2}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries\MakeUppercase}{}{0pt}{}[\vspace{-4pt}\rule{\linewidth}{0.6pt}]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=0pt,topsep=1pt,parsep=0pt}
+% \entry{left}{right}: one line, date flush right
+\newcommand{\entry}[2]{#1\hfill #2\par}
+% \project{dates}{title}{funder}{role}{bullets}
+\newcommand{\project}[5]{\item \textbf{(#1) #2}\\ #3 \textbar{} \textit{#4}
+  \begin{itemize}[label=$\circ$]#5\end{itemize}\vspace{1pt}}
+
+\begin{document}
+
+\begin{center}
+{\fontsize{18}{20}\selectfont\bfseries DANA YOU}\\[2pt]
+Seoul, South Korea \textbar{} E: \link{mailto:dnyou@seoultech.ac.kr}{dnyou@seoultech.ac.kr} \textbar{} Website: \link{https://danayoou.github.io}{danayoou.github.io}
+\end{center}
+
+\section{Education}
+\entry{\textbf{Seoul National University of Science and Technology,} Seoul, South Korea}{Mar. 2026 --}
+Ph.D. in Applied Artificial Intelligence\par\smallskip
+
+\entry{\textbf{Seoul National University of Science and Technology,} Seoul, South Korea}{Sep. 2024 -- Feb. 2026}
+M.S. in Applied Artificial Intelligence\\
+GPA: 4.25/4.5 (Major GPA: 4.25/4.5)
+\begin{itemize}
+\item Master's thesis: LLM-based Virtual Counselor: A Comparison of Socratic and Didactic Counseling Styles for Academic Stress Management -- \textbf{Best Thesis Award}
+\end{itemize}\smallskip
+
+\entry{\textbf{Seoul National University of Science and Technology,} Seoul, South Korea}{Mar. 2021 -- Aug. 2024}
+B.S. in Applied Artificial Intelligence\\
+GPA: 4.12/4.5 (Major GPA: 4.3/4.5)
+\begin{itemize}
+\item Bachelor's thesis: `Gomin Moni': An academic stress management platform for university students
+\end{itemize}
+
+\section{Selected Publications}
+\begin{itemize}[itemsep=1pt]
+\item \textbf{You, D.}, Monteiro, D., \& Seo, K. (2026). LLM-based chatbots for academic stress counseling: Comparing Socratic and didactic styles in fostering stress reduction and therapeutic alliance. \textbf{Interactive Learning Environments}. -- \textbf{SSCI, JCR Top 3\%, Q1}
+\item \textbf{You, D.}, Kim, S., Kwon, J. S., Lee, Y., \& Seo, K. (2026, April). Assessing adaptive behavior in individuals with intellectual disability through head movement analysis in virtual reality. In Proceedings of the Extended Abstracts of the \textbf{CHI Conference on Human Factors in Computing Systems}.
+\item \textbf{You, D.}, Kim, Y., \& Seo, K. (2025, April). Tailored Virtual Agent Guidance for Stress Management: Comparing Directive and Non-Directive Approaches by Alexithymia Status. In Proceedings of the Extended Abstracts of the \textbf{CHI Conference on Human Factors in Computing Systems} (pp. 1--8).
+\item \textbf{You, D.}, Kwon, J. S., Lee, Y., \& Seo, K. (2026). Detecting barriers in virtual reality: Behavioral markers for individuals with intellectual disabilities. \textbf{Proceedings of HCI Korea}. -- \textbf{Oral Presentation}
+\end{itemize}
+
+\section{Research Experience}
+\textbf{Human-centered Artificial Intelligence (HAI) Lab, Seoul National University of Science and Technology}\\
+Research Advisor: Prof. Kyoungwon Seo\\
+\entry{\textbf{\textit{Graduate Researcher}}}{Sep. 2024 --}
+\begin{itemize}
+\project{Apr. 2025 -- Present}{On-Device AI-Based Self-Guided Hemorrhage Management System for Vascular Intervention Using Vascular Image Data}{Ministry of Trade, Industry and Energy (MOTIE)}{Lead Researcher}{
+  \item Designed the clinical data collection process with Asan Medical Center, synchronizing ultrasound imaging, compression force, and EHR before, during, and after manual compression; data collection ongoing (57 participants)
+  \item Preparing manuscripts for a domestic conference and an international journal
+  \item Co-invented a method that predicts vascular structure deformation from ultrasound and compression data toward autonomous hemostasis (KR patent filed 2026)}
+\project{Apr. 2025 -- Dec. 2025}{Development of AI-Based Social Interaction Analysis and Learning Model for Immersive Content for People with Developmental Disabilities}{Ministry of SMEs and Startups (MSS)}{Lead Researcher}{
+  \item Designed a virtual greeting test and ran a field study with 32 individuals with intellectual disability at a special education school
+  \item Engineered head-movement kinematic features and trained an SVM classifier that distinguished high and low adaptive behavior with 80.95\% accuracy (CHI 2026 Poster; HCI Korea 2026 Oral)}
+\project{Dec. 2024 -- Jun. 2025}{Visualization of Digital Twin Pilot Model and Synthetic Data Collection Services}{Korea Institute of Industrial Technology (KITECH)}{Research Assistant}{
+  \item Built Unreal Engine--based visualizations of the digital twin pilot model for synthetic data collection}
+\project{Jul. 2023 -- Aug. 2025}{AI Copilot Technologies for Adaptive, Teacher-Augmented Learning in Future Classrooms}{Institute for Information \& Communications Technology Planning \& Evaluation (IITP)}{Research Assistant}{
+  \item Supported data collection and assisted with user experiments}
+\project{Jan. 2024 -- May 2025}{Development of LLM-Based Counseling Chatbot for Academic Stress Management}{Lab Project}{Lead Researcher}{
+  \item Designed Didactic (directive) and Socratic (non-directive) LLM counseling chatbots and ran a within-subject mixed-methods study (N = 44), combining repeated-measures ANOVA with narrative analysis of interviews (ILE 2026; M.S. thesis, Best Thesis Award)
+  \item Extended the design to an LLM-powered virtual agent and showed that the better-fitting guidance style depended on users' alexithymia status (N = 22; CHI 2025 Late-Breaking Work)}
+\project{Jan. 2024 -- May 2025}{Study of Self-Disclosing Chatbot in Academic Stress Assessment}{Institute for Information \& Communications Technology Planning \& Evaluation (IITP)}{Research Assistant}{
+  \item Co-developed a self-disclosing chatbot for academic stress assessment and supported a user study with 50 university students; co-inventor of KR Patent 10-2812627}
+\end{itemize}
+\entry{\textbf{\textit{Undergraduate Researcher}}}{Mar. 2023 -- Aug. 2024}
+\begin{itemize}
+\project{Mar. 2023 -- Feb. 2024}{Development of Multimodal Deep Learning--Based Digital Biomarkers for Early Dementia Diagnosis Using VR Daily Activity Data}{National Research Foundation of Korea (NRF)}{Research Assistant}{
+  \item Collected multimodal VR daily-activity data from mild cognitive impairment (MCI) and healthy control participants and cleaned it into an analysis-ready dataset
+  \item Built multimodal predictive models to distinguish MCI from healthy controls}
+\project{Mar. 2023 -- Feb. 2024}{Development of a DTx for Memory Assessment through Interaction with VR-Based Avatars}{Lab Project}{Lead Researcher}{
+  \item Developed a Unity-based VR memory training system with an interactive virtual agent
+  \item Designed and ran a Wizard-of-Oz feasibility and usability study showing that active interaction with the agent increased social presence (HCI Korea 2024)}
+\end{itemize}
+
+\section{Teaching Experience}
+\entry{\textbf{\textit{Technical Tutor}}}{May 2026 -- Aug. 2026}
+2026 Hyundai Motor Company Big Data Bootcamp, Hyundai Motor Company \& Elice
+\begin{itemize}
+\item Coached engineers one-on-one on applying ML/DL to their own manufacturing and quality data (PBL)
+\item Guided model selection, feature design, and evaluation; debugged code and evaluated final projects
+\end{itemize}\smallskip
+\entry{\textbf{\textit{Teaching Assistant}}}{Spring 2026}
+Human-Computer Interaction, Seoul National University of Science and Technology
+\begin{itemize}
+\item Redesigned the syllabus and course materials around the Design Thinking process
+\item Designed a user-research-driven assignment for building LLM-based services
+\end{itemize}\smallskip
+\entry{\textbf{\textit{Teaching Assistant}}}{Fall 2024}
+Deep Learning, Seoul National University of Science and Technology
+\begin{itemize}
+\item Designed a final project applying CNN-based deep learning models to predict drivers' physical and cognitive states from image data
+\end{itemize}
+
+\section{Additional Information}
+\textbf{Skills}: HCI theories and models, experimental design, UX design, user research, prototyping, usability testing, Wizard-of-Oz studies, Python, C/C\#, Dart, SPSS, Unity, Unreal Engine, ML/DL, feature engineering, AI agent development\par\smallskip
+\textbf{Honors and Awards}: \textbf{\textit{Graduate International Collaborative Research Grant}} (₩5,000,000), 2026, Seoul National University of Science and Technology (SeoulTech); \textbf{\textit{Outstanding Research Team (PYIT) Grant}} (₩5,000,000; team lead), 2026, SeoulTech; \textbf{\textit{Best Thesis Award}} (M.S.), 2026, SeoulTech; \textbf{\textit{AI SeoulTech Graduate Scholarship}} (₩5,000,000), 2025, Seoul Scholarship Foundation; \textbf{\textit{Future Talent Scholarship}}, 2024--2026, SeoulTech; \textbf{\textit{Full Tuition Academic Scholarship}}, 2021--2024, SeoulTech; \textbf{\textit{Best Poster Award}}, 2024 Capstone Design, SeoulTech\par\smallskip
+\textbf{Patents}: Self-Disclosure Chatbot and Its Method Assisting Accurate Academic Stress Assessment through Self-Reflection (KR Patent No. 10-2812627, registered May 2025); Method for Predicting Vascular Structure Deformation Using Ultrasound Images and Compression Information (KR Patent App. No. 10-2026-0110254, filed Jun. 2026)
+
+\end{document}
